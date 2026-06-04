@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ![Banner](./banner.png)
 
 # HackerNews Analysis Agent
@@ -76,3 +77,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 - [Agno Framework](https://www.agno.com/)
 - [Nebius Token Factory](https://studio.nebius.ai/)
+=======
+# hackernews-ai-agent
+AI agent that analyzes HackerNews trends using Agno framework and LLM APIs
+>>>>>>> f43b27ab8f77e2bb303453c2570ac9e3975438d7
